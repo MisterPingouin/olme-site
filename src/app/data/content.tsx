@@ -188,12 +188,12 @@ export const MIXO_SECTIONS: CocktailSection[] = [
       //   notes: "Doux, floral — Umeshu, liqueur cuir lointain, citron & eau pétillante.",
       //   price: 10,
       // },
-            {
-        name: "Saudade",
-        notes:
-          "Floral, légèrement amer — Porto blanc, Suze, citron & émulsifiant.",
-        price: 10,
-      },
+
+// {      name: "Saudade",
+//                    notes:
+//                              "Floral, légèrement amer — Porto blanc, Suze, citron & émulsifiant.",
+//                                      price: 10,
+//                                            },
       //       {
       //   name: "Pedro y Palomino",
       //   notes:
@@ -521,17 +521,17 @@ export const WINES: WineSection[] = [
         bottleCl: 75,
       },
 
-                  {
-        name: "Entre Copains",
-        domain: "dom. Prapin",
-        region: "Coteaux-du-Lyonnais -",
-        grapes: "100% gamay",
-        notes: "Léger et fruité : framboise, fraise",
-        //         byGlass: 6,
-        // glassCl: 12,
-        bottle: 29,
-        bottleCl: 75,
-      },
+      //             {
+      //   name: "Entre Copains",
+      //   domain: "dom. Prapin",
+      //   region: "Coteaux-du-Lyonnais -",
+      //   grapes: "100% gamay",
+      //   notes: "Léger et fruité : framboise, fraise",
+      //   //         byGlass: 6,
+      //   // glassCl: 12,
+      //   bottle: 29,
+      //   bottleCl: 75,
+      // },
             {
         name: "Les toto",
         domain: "Clot de l’Oum",
@@ -710,7 +710,7 @@ export const BRUT_FOOD: { title: string; items: { name: string; price: number }[
         // { name: "Lomo Serrano Reserva", price: 11 },
     { name: "Jambon Basque Duroc 30 mois d’affinage", price: 12 },
     // { name: "Dessert à boire alcoolisé", price: 13 },
-    { name: "Le dessert d'Olmé", price: 6.5 },
+    // { name: "Le dessert d'Olmé", price: 6.5 },
   ],
 };
 // ================================================
