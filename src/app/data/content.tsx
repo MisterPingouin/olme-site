@@ -161,6 +161,14 @@ export const BEERS: BeerItem[] = [
 },
 
             {
+  name: "Fils de pomme -  Cidre",
+  style: "Cidre Brut — 5.5%",
+
+        price: 7,
+        sizeCl: 33,
+},
+
+            {
   name: "Fils de pomme - Poiré",
   style: "Le poiré — 3.5%",
 
