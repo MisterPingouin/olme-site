@@ -240,12 +240,12 @@ export const MIXO_SECTIONS: CocktailSection[] = [
       //     "Frais, végétal — Vodka, liqueur de pandan, sirop de wasabi, coriandre & citron.",
       //   price: 12,
       // },
-            {
-  name: "Coldbrew martini",
-  notes:
-    "Gourmand — Vodka, liqueur de café, café extrait à froid du Guatemala.",
-  price: 12,
-},
+//             {
+//   name: "Coldbrew martini",
+//   notes:
+//     "Gourmand — Vodka, liqueur de café, café extrait à froid du Guatemala.",
+//   price: 12,
+// },
 //       {
 //   name: "Rivage épicé",
 //   notes:
@@ -286,6 +286,11 @@ export const MIXO_SECTIONS: CocktailSection[] = [
   notes: "Fumé, amer — Mezcal au café, vermouth rouge & campari.",
   price: 13,
 },
+      {
+        name: "Hanami",
+        notes: "Puissant, patissier — Calvados, umeshu, vermouth, teinture de prunes et écorcses du sishuan & orange bitter.",
+        price: 13,
+      },
       // {
       //   name: "Tramonto a Capri",
       //   notes: "Onctueux, floral — Grappa, citron vert, sucre de canne & émulsifiant.",
@@ -718,6 +723,8 @@ export const BRUT_FOOD: { title: string; items: { name: string; price: number }[
         // { name: "Lomo Serrano Reserva", price: 11 },
     { name: "Jambon Basque Duroc 30 mois d’affinage", price: 12 },
     // { name: "Dessert à boire alcoolisé", price: 13 },
+        { name: "Bûche framboise, croustillant praliné aux amandes", price: 8 },
+
     // { name: "Le dessert d'Olmé", price: 6.5 },
   ],
 };
