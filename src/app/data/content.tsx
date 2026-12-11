@@ -288,7 +288,7 @@ export const MIXO_SECTIONS: CocktailSection[] = [
 },
       {
         name: "Hanami",
-        notes: "Puissant, patissier — Calvados, umeshu, vermouth, teinture de prunes et écorcses du sishuan & orange bitter.",
+        notes: "Puissant, patissier — Calvados, umeshu, vermouth, teinture de prunes et écorses du sishuan & orange bitter.",
         price: 13,
       },
       // {
@@ -723,7 +723,7 @@ export const BRUT_FOOD: { title: string; items: { name: string; price: number }[
         // { name: "Lomo Serrano Reserva", price: 11 },
     { name: "Jambon Basque Duroc 30 mois d’affinage", price: 12 },
     // { name: "Dessert à boire alcoolisé", price: 13 },
-        { name: "Bûche framboise, croustillant praliné aux amandes", price: 8 },
+        { name: "Bûche vanille, framboise, croustillant praliné aux amandes", price: 8 },
 
     // { name: "Le dessert d'Olmé", price: 6.5 },
   ],
