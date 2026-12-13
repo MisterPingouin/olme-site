@@ -19,8 +19,7 @@ export default function Infos() {
 
         {/* Règle pointillée sous le titre */}
         {/* <hr className="mt-6 border-0 border-b-2 border-dotted border-o-green/60" /> */}
-       <div className="mt-12 md:flex md:gap-10 text-o-green/90">
-                 <div className="flex-1 min-w-0">
+<div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-o-green/90">                 <div className="flex-1 min-w-0">
             <div className="font-b mb-1">Réservation</div>
             <p className="break-words">{INFOS.reservation}</p>
           </div>
@@ -28,6 +27,22 @@ export default function Infos() {
             <div className="font-b mb-1">Groupes & privatisation</div>
             <p className="break-words">{INFOS.groups}</p>
           </div>
+          <div className="flex-1 min-w-0 mt-8 md:mt-0">
+  <div className="font-b mb-1">Ateliers cocktails</div>
+  <p className="break-words">
+    Chez Olmé, viens te glisser dans la peau d’un·e barman.maid le temps
+    de 2 heures ! Au programme : quelques tours de shaker, nos astuces
+    de mixologie et plein de tips à repartir avec. Un atelier animé par
+    la dream team Lilya & Anthony, tous les samedis. Pour réserver ou en
+    savoir plus, écris-nous à{" "}
+    <a
+      href="mailto:contact@olmebar.com?subject=Atelier%20cocktails"
+      className="underline underline-offset-4 decoration-o-green/40 hover:decoration-o-green"
+    >
+      contact@olmebar.com
+    </a>.
+  </p>
+</div>
           <div className="flex-1 min-w-0 mt-8 md:mt-0">
             <div className="font-b mb-1">Terrasses</div>
             <p className="break-words">{INFOS.terraces}</p>
