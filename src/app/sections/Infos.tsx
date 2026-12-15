@@ -28,7 +28,7 @@ export default function Infos() {
             <p className="break-words">{INFOS.groups}</p>
           </div>
           <div className="flex-1 min-w-0 mt-8 md:mt-0">
-  <div className="font-b mb-1">Ateliers cocktails</div>
+  <div className="font-b mb-1">Atelier cocktail</div>
   <p className="break-words">
     Chez Olmé, viens te glisser dans la peau d’un·e barman.maid le temps
     de 2 heures ! Au programme : quelques tours de shaker, nos astuces
