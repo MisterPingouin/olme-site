@@ -302,6 +302,12 @@ export const MIXO_SECTIONS: CocktailSection[] = [
           "Exotique, acidulé — Rhum ananas, rhum des Caraïbes, citron vert, sucre de canne & sel.",
         price: 14,
       },
+            {
+        name: "Ong-bak",
+        notes:
+          "Herbacé, acidulé — Rhum agricole thaïlandais, basilic thaï, citron vert, sucre de canne & sel.",
+        price: 14,
+      },
       // {
       //   name: "Grain sauvage",
       //   notes:
@@ -723,7 +729,7 @@ export const BRUT_FOOD: { title: string; items: { name: string; price: number }[
         // { name: "Lomo Serrano Reserva", price: 11 },
     { name: "Jambon Basque Duroc 30 mois d’affinage", price: 12 },
     // { name: "Dessert à boire alcoolisé", price: 13 },
-        { name: "Bûche vanille, framboise, croustillant praliné aux amandes", price: 8 },
+        // { name: "Bûche vanille, framboise, croustillant praliné aux amandes", price: 8 },
 
     // { name: "Le dessert d'Olmé", price: 6.5 },
   ],
