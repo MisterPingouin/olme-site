@@ -296,12 +296,12 @@ export const MIXO_SECTIONS: CocktailSection[] = [
       //   notes: "Onctueux, floral — Grappa, citron vert, sucre de canne & émulsifiant.",
       //   price: 14,
       // },
-      {
-        name: "Vent des Caraïbes",
-        notes:
-          "Exotique, acidulé — Rhum ananas, rhum des Caraïbes, citron vert, sucre de canne & sel.",
-        price: 14,
-      },
+      // {
+      //   name: "Vent des Caraïbes",
+      //   notes:
+      //     "Exotique, acidulé — Rhum ananas, rhum des Caraïbes, citron vert, sucre de canne & sel.",
+      //   price: 14,
+      // },
             {
         name: "Ong-bak",
         notes:
