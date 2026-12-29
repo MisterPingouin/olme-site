@@ -234,6 +234,12 @@ export const MIXO_SECTIONS: CocktailSection[] = [
         price: 13,
         happyHourPrice: 12,
       },
+                  {
+        name: "Huayna Picchu",
+        notes:
+          "Soyeux, profond — Pisco, fino, vermouth rouge.",
+        price: 12,
+      },
       //       {
       //   name: "Mushu",
       //   notes:
