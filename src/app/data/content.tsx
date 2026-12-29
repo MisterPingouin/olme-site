@@ -286,11 +286,11 @@ export const MIXO_SECTIONS: CocktailSection[] = [
   notes: "Fumé, amer — Mezcal au café, vermouth rouge & campari.",
   price: 13,
 },
-      {
-        name: "Hanami",
-        notes: "Puissant, patissier — Calvados, umeshu, vermouth, teinture de prunes et écorses du sishuan & orange bitter.",
-        price: 13,
-      },
+      // {
+      //   name: "Hanami",
+      //   notes: "Puissant, patissier — Calvados, umeshu, vermouth, teinture de prunes et écorses du sishuan & orange bitter.",
+      //   price: 13,
+      // },
       // {
       //   name: "Tramonto a Capri",
       //   notes: "Onctueux, floral — Grappa, citron vert, sucre de canne & émulsifiant.",
@@ -723,7 +723,7 @@ export const BRUT_FOOD: { title: string; items: { name: string; price: number }[
     // { name: "Tomme de brebis basque", price: 8.5 },
     // { name: "Burrata des Pouilles, pesto végétal aux graines de tournesol", price: 10 },
     { name: "Sprats légèrement fumés ( cousin de la sardine )", price: 9.5 },
-    { name: "Terrine de campagne & pickles", price: 9 },
+    // { name: "Terrine de campagne & pickles", price: 9 },
     // { name: "Saucisson de bellota", price: 10 },
     // { name: "Jambon Serrano Gran Reserva", price: 10 },
         // { name: "Lomo Serrano Reserva", price: 11 },
